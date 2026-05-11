@@ -1,0 +1,104 @@
+2025-03-21 12:36:36,080 - root - INFO - Initializing SolidWorks connection...
+2025-03-21 12:36:36,472 - root - INFO - SolidWorks Prompt Controller initialized successfully
+2025-03-21 12:38:59,333 - root - INFO - Processing prompt: create a rectangular box, 100mm x 50mm x 30mm
+2025-03-21 12:39:00,234 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-03-21 12:39:00,238 - root - ERROR - Error generating modeling plan: Error code: 401 - {'error': {'message': 'Incorrect API key provided: YOUR_API_KEY. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-03-21 12:39:00,247 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 401 - {'error': {'message': 'Incorrect API key provided: YOUR_API_KEY. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-03-21 12:40:54,561 - root - INFO - Initializing SolidWorks connection...
+2025-03-21 12:40:54,915 - root - INFO - SolidWorks Prompt Controller initialized successfully
+2025-03-21 12:42:16,855 - root - INFO - Processing prompt: create a rectangle box, 100mm x 50mm x 30mm
+2025-03-21 12:42:18,666 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:42:18,667 - openai._base_client - INFO - Retrying request to /chat/completions in 0.391751 seconds
+2025-03-21 12:42:19,517 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:42:19,518 - openai._base_client - INFO - Retrying request to /chat/completions in 0.884848 seconds
+2025-03-21 12:42:20,797 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:42:20,800 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:42:20,801 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:42:58,203 - root - ERROR - Error saving model: No active document to save
+2025-03-21 12:44:41,908 - root - INFO - Processing prompt: create a reactangle box, 100mm x 50mm x 30mm
+2025-03-21 12:44:42,568 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:44:42,569 - openai._base_client - INFO - Retrying request to /chat/completions in 0.391881 seconds
+2025-03-21 12:44:43,354 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:44:43,355 - openai._base_client - INFO - Retrying request to /chat/completions in 0.759888 seconds
+2025-03-21 12:44:44,493 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:44:44,495 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:44:44,495 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:45:22,372 - root - ERROR - Error saving model: No active document to save
+2025-03-21 12:47:33,731 - root - INFO - Initializing SolidWorks connection...
+2025-03-21 12:47:34,061 - root - INFO - SolidWorks Prompt Controller initialized successfully
+2025-03-21 12:47:49,465 - root - INFO - Processing prompt: python solidworks_llm_controller.py -i -k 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
+2025-03-21 12:47:50,879 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:47:50,879 - openai._base_client - INFO - Retrying request to /chat/completions in 0.457411 seconds
+2025-03-21 12:47:51,841 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:47:51,842 - openai._base_client - INFO - Retrying request to /chat/completions in 0.980732 seconds
+2025-03-21 12:47:53,278 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:47:53,281 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:47:53,282 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:49:33,428 - root - INFO - Initializing SolidWorks connection...
+2025-03-21 12:50:03,287 - root - INFO - SolidWorks Prompt Controller initialized successfully
+2025-03-21 12:50:03,290 - root - INFO - Processing prompt: python solidworks_llm_controller.py -i -k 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
+2025-03-21 12:50:04,167 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:50:04,169 - openai._base_client - INFO - Retrying request to /chat/completions in 0.383482 seconds
+2025-03-21 12:50:04,930 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:50:04,931 - openai._base_client - INFO - Retrying request to /chat/completions in 0.865161 seconds
+2025-03-21 12:50:06,239 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:50:06,241 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:50:06,241 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:51:08,204 - root - ERROR - Error saving model: No active document to save
+2025-03-21 12:51:36,418 - root - INFO - Processing prompt: skk
+2025-03-21 12:51:37,098 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:51:37,098 - openai._base_client - INFO - Retrying request to /chat/completions in 0.400111 seconds
+2025-03-21 12:51:37,828 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:51:37,829 - openai._base_client - INFO - Retrying request to /chat/completions in 0.838601 seconds
+2025-03-21 12:51:39,019 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:51:39,020 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:51:39,021 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:51:46,716 - root - INFO - SolidWorks connection closed
+2025-03-21 12:53:51,000 - root - INFO - Initializing SolidWorks connection...
+2025-03-21 12:54:16,739 - root - INFO - SolidWorks Prompt Controller initialized successfully
+2025-03-21 12:54:16,741 - root - INFO - Processing prompt: python solidworks_llm_controller.py -i -k sk-proj-c2_MxW8ip1KJ9MY8_zsSsB3-aEKWkDTJXD_uNZruGDX9LVVD174Wlo8
+2025-03-21 12:54:18,119 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:54:18,120 - openai._base_client - INFO - Retrying request to /chat/completions in 0.440572 seconds
+2025-03-21 12:54:19,038 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:54:19,040 - openai._base_client - INFO - Retrying request to /chat/completions in 0.946465 seconds
+2025-03-21 12:54:20,478 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:54:20,483 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:54:20,484 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:55:39,425 - root - ERROR - Error saving model: No active document to save
+2025-03-21 12:56:21,540 - root - INFO - Processing prompt: create a rectangular box, 100mm x 50mm x 30mm
+2025-03-21 12:56:22,861 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:56:22,862 - openai._base_client - INFO - Retrying request to /chat/completions in 0.385245 seconds
+2025-03-21 12:56:23,688 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:56:23,689 - openai._base_client - INFO - Retrying request to /chat/completions in 0.961583 seconds
+2025-03-21 12:56:25,043 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-21 12:56:25,044 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:56:25,045 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-21 12:56:54,186 - root - ERROR - Error saving model: No active document to save
+2025-03-22 15:04:46,144 - root - INFO - Initializing SolidWorks connection...
+2025-03-22 15:05:20,712 - root - INFO - SolidWorks Prompt Controller initialized successfully
+2025-03-22 15:05:52,699 - root - INFO - Processing prompt: create a rectangular box, 100mm x 50mm x 30mm
+2025-03-22 15:05:55,281 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-22 15:05:55,292 - openai._base_client - INFO - Retrying request to /chat/completions in 0.449761 seconds
+2025-03-22 15:05:56,504 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-22 15:05:56,506 - openai._base_client - INFO - Retrying request to /chat/completions in 0.927224 seconds
+2025-03-22 15:05:57,889 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-22 15:05:57,893 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-22 15:05:57,894 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-22 15:06:35,784 - root - INFO - Processing prompt: create a rectangular box, 100mm x 50mm x 30mm
+2025-03-22 15:06:37,255 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-22 15:06:37,256 - openai._base_client - INFO - Retrying request to /chat/completions in 0.476177 seconds
+2025-03-22 15:06:38,485 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-22 15:06:38,486 - openai._base_client - INFO - Retrying request to /chat/completions in 0.927856 seconds
+2025-03-22 15:06:39,921 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-22 15:06:39,922 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-22 15:06:39,923 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-22 15:07:32,142 - root - ERROR - Error saving model: No active document to save
+2025-03-22 15:13:42,657 - root - INFO - Processing prompt: python solidworks_llm_controller.py -h
+2025-03-22 15:13:44,120 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-22 15:13:44,136 - openai._base_client - INFO - Retrying request to /chat/completions in 0.481414 seconds
+2025-03-22 15:13:45,138 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-22 15:13:45,139 - openai._base_client - INFO - Retrying request to /chat/completions in 0.766894 seconds
+2025-03-22 15:13:46,730 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-03-22 15:13:46,731 - root - ERROR - Error generating modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-22 15:13:46,732 - root - ERROR - Error creating model from prompt: Failed to generate modeling plan: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-03-22 15:14:01,334 - root - ERROR - Error saving model: No active document to save
